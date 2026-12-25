@@ -1,0 +1,7 @@
+# Used when Netlify builds from a Git repository. Manual deploys upload the prebuilt dist folder.
+[build]
+  command = "node build.mjs"
+  publish = "dist"
+
+[build.environment]
+  NODE_VERSION = "22"

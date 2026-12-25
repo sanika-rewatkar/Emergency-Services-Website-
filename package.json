@@ -1,0 +1,11 @@
+{
+  "name": "emergency-services",
+  "private": true,
+  "type": "module",
+  "engines": { "node": ">=20" },
+  "scripts": {
+    "build": "node build.mjs",
+    "media": "node media/render.mjs",
+    "test": "node --test"
+  }
+}
